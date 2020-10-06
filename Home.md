@@ -56,7 +56,7 @@ function getImage(img) {
 
 | Method | Params | Return       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
-| [capture](#capture) | callback:Function, callback:Function | | Executes audio recorder |
+| [capture](#capture-audio) | callback:Function, callback:Function | | Executes audio recorder |
 | [stop](#stop) | callback:Function,callback:Function | | Stops audio recording |
 
 
