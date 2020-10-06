@@ -4,9 +4,9 @@ Welcome to the svyCapture wiki!
 svyCapture is a simple service to capture screenshots and audio from browser to a callback method executing on the server.
 
 Table of contents
-* [svyCapture API](#svyCapture-api)
+* [svycapture-screen API](#svycapture-screen)
 
-# svyCapture API
+# svycapture-screen API
 
 | Method | Params | Return       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
