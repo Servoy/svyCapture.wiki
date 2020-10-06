@@ -80,7 +80,7 @@ Stops audio recording.
 
 | Type   | Name  | Description           | Required |
 | :----- |:------| :--------------------| :---------- |
-| Function| successCallback| The function will be called if successful in stopping recording| Required|
+| Function| successCallback| The function will be called if successful in stopping recording| Optional|
 | Function| errorCallback| The function will be called if something fails | Optional|
 
 **Returns** void
