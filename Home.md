@@ -6,7 +6,7 @@ svyCapture is a simple service to capture screenshots and audio from browser to 
 Table of contents
 * [svyCapture API](#svyCapture-api)
 
-# svyKeyListener API
+# svyCapture API
 
 | Method | Params | Return       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
