@@ -31,6 +31,7 @@ Executes screen-capture using canvas to html approach.
 ## captureViaDisplayMedia
 
 Executes screen-capture using display media API.
+
 **Params**
 
 | Type   | Name  | Description           | Required |
